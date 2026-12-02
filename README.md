@@ -44,4 +44,3 @@ Este espaço é o meu portfólio de evolução. Aqui você vai encontrar:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielffs2)
 
 [![DIO](https://img.shields.io/badge/DIO-000000?style=for-the-badge)](https://www.dio.me/users/gabriel_fazio_silva)
--->
