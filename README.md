@@ -19,12 +19,26 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 ![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge)
 ![Medusa](https://img.shields.io/badge/Medusa-4B0082?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 **Em breve na minha trilha:**
 
 ![AWS](https://img.shields.io/badge/AWS_(Em_breve)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | O que ele demonstra |
+| --- | --- |
+| [**Desafio Medusa — Brute Force**](https://github.com/gabrielffs2/Desafio-Medusa-Brute-Force) | Força bruta em FTP com Medusa, automação de login web com Hydra e password spraying em SMB com Enum4linux, em laboratório isolado com Metasploitable 2. |
+| [**Ransomware simulado em Python**](https://github.com/gabrielffs2/DIO-ransomware-simulado-python) | Criptografia simétrica com `Fernet`, rotina de backup, restauração dos arquivos e análise das defesas contra ransomware. |
+
+> Todos os testes foram feitos em laboratório próprio e isolado, com dados fictícios.
 
 ---
 
