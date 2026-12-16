@@ -36,7 +36,7 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 | Projeto | O que ele demonstra |
 | --- | --- |
 | [**Desafio Medusa — Brute Force**](https://github.com/gabrielffs2/Desafio-Medusa-Brute-Force) | Força bruta em FTP com Medusa, automação de login web com Hydra e password spraying em SMB com Enum4linux, em laboratório isolado com Metasploitable 2. |
-| [**Ransomware simulado em Python**](https://github.com/gabrielffs2/DIO-ransomware-simulado-python) | Criptografia simétrica com `Fernet`, rotina de backup, restauração dos arquivos e análise das defesas contra ransomware. |
+| [**Simulação de Malware em Python — Ransomware e Keylogger**](https://github.com/gabrielffs2/DIO-ransomware-simulado-python) | Criptografia simétrica com `Fernet`, backup e restauração de arquivos; keylogger com `pynput` (captura local em `log.txt`, versão furtiva em `.pyw` e envio por e-mail via SMTP), além das defesas contra esses ataques. |
 
 > Todos os testes foram feitos em laboratório próprio e isolado, com dados fictícios.
 
