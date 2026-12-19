@@ -2,7 +2,7 @@
 
 Tenho 20 anos e estou dando meus primeiros passos na área de tecnologia, com foco em **Cibersegurança** e **Computação em Nuvem**.
 
-- 🛡️ Atualmente cursando o **Bootcamp de Cibersegurança do Santander** na **DIO**
+- 🎓 Concluí o **Bootcamp de Cibersegurança do Santander** na **DIO**
 - ☁️ Próximo passo: **Bootcamp de AWS** na DIO
 - 🎯 **Objetivo:** Em busca da minha **primeira oportunidade** na área de Tecnologia / Cibersegurança (Vaga Júnior, Trainee ou Estágio)
 - 🌎 Idiomas: **Português** (nativo) | **Inglês** (em aprendizado)
