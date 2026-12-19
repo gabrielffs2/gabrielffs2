@@ -48,12 +48,18 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 
 ### 🎓 Certificações
 
-| Certificação | Instituição | Carga horária | Conclusão |
-| --- | --- | --- | --- |
-| **Santander — Cibersegurança do Zero à Prática** (Bootcamp) | DIO / Santander | 37 horas | Dezembro de 2026 |
-| **Imersão Claude na Prática** | Daxus | 8 horas | Novembro de 2026 |
-
-Código de validação do certificado do bootcamp: `NPMSI541`.
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="certificados/bootcamp-santander-ciberseguranca.png"><img src="certificados/bootcamp-santander-ciberseguranca.png" alt="Certificado do bootcamp Santander — Cibersegurança do Zero à Prática, da DIO" width="100%"></a>
+      <sub><strong>Santander — Cibersegurança do Zero à Prática</strong><br>DIO / Santander · 37 horas · Dezembro de 2026 · Código: <code>NPMSI541</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="certificados/imersao-claude-na-pratica-daxus.png"><img src="certificados/imersao-claude-na-pratica-daxus.png" alt="Certificado de participação da Imersão Claude na Prática, da Daxus" width="100%"></a>
+      <sub><strong>Imersão Claude na Prática</strong><br>Daxus · 8 horas · Novembro de 2026</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
