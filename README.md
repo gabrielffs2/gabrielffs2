@@ -2,7 +2,7 @@
 
 Tenho 20 anos e estou dando meus primeiros passos na área de tecnologia, com foco em **Cibersegurança** e **Computação em Nuvem**.
 
-- 🎓 Concluí o **Bootcamp de Cibersegurança do Santander** na **DIO**
+- 🎓 Concluí o bootcamp **Santander — Cibersegurança do Zero à Prática** na **DIO** (37 horas)
 - ☁️ Próximo passo: **Bootcamp de AWS** na DIO
 - 🎯 **Objetivo:** Em busca da minha **primeira oportunidade** na área de Tecnologia / Cibersegurança (Vaga Júnior, Trainee ou Estágio)
 - 🌎 Idiomas: **Português** (nativo) | **Inglês** (em aprendizado)
@@ -43,6 +43,17 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 | [**DIO Agent — Especialização em Segurança**](https://github.com/gabrielffs2/dio-agent-seguranca) | Agente de IA especializado em Segurança da Informação: skill de análise de vulnerabilidades defensiva, base de conhecimento própria, persona ajustada e correção de SQL injection em Python com consulta parametrizada e hash SHA-256, com testes em laboratório isolado e prints do processo. |
 
 > Todos os testes foram feitos em laboratório próprio e isolado, com dados fictícios.
+
+---
+
+### 🎓 Certificações
+
+| Certificação | Instituição | Carga horária | Conclusão |
+| --- | --- | --- | --- |
+| **Santander — Cibersegurança do Zero à Prática** (Bootcamp) | DIO / Santander | 37 horas | Dezembro de 2026 |
+| **Imersão Claude na Prática** | Daxus | 8 horas | Novembro de 2026 |
+
+Código de validação do certificado do bootcamp: `NPMSI541`.
 
 ---
 
