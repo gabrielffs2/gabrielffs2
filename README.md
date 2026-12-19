@@ -20,6 +20,9 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 ![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge)
 ![Medusa](https://img.shields.io/badge/Medusa-4B0082?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Segurança da Informação](https://img.shields.io/badge/Seguran%C3%A7a_da_Informa%C3%A7%C3%A3o-0B6E4F?style=for-the-badge)
+![Análise de Vulnerabilidades](https://img.shields.io/badge/An%C3%A1lise_de_Vulnerabilidades-6B21A8?style=for-the-badge)
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-4F46E5?style=for-the-badge)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -37,6 +40,7 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 | --- | --- |
 | [**Desafio Medusa — Brute Force**](https://github.com/gabrielffs2/Desafio-Medusa-Brute-Force) | Força bruta em FTP com Medusa, automação de login web com Hydra e password spraying em SMB com Enum4linux, em laboratório isolado com Metasploitable 2. |
 | [**Simulação de Malware em Python — Ransomware e Keylogger**](https://github.com/gabrielffs2/DIO-ransomware-simulado-python) | Criptografia simétrica com `Fernet`, backup e restauração de arquivos; keylogger com `pynput` (captura local em `log.txt`, versão furtiva em `.pyw` e envio por e-mail via SMTP), além das defesas contra esses ataques. |
+| [**DIO Agent — Especialização em Segurança**](https://github.com/gabrielffs2/dio-agent-seguranca) | Agente de IA especializado em Segurança da Informação: skill de análise de vulnerabilidades defensiva, base de conhecimento própria, persona ajustada e correção de SQL injection em Python com consulta parametrizada e hash SHA-256, com testes em laboratório isolado e prints do processo. |
 
 > Todos os testes foram feitos em laboratório próprio e isolado, com dados fictícios.
 
@@ -47,7 +51,8 @@ Conhecimentos em nível **básico / inicial**, aplicados nos laboratórios e des
 Este espaço é o meu portfólio de evolução. Aqui você vai encontrar:
 - Anotações e resumos práticos do que aprendo nos bootcamps;
 - Desafios de código e laboratórios de cibersegurança;
-- Projetos iniciais para fixar fundamentos de Linux, redes e segurança.
+- Projetos iniciais para fixar fundamentos de Linux, redes e segurança;
+- Projetos com agentes de IA aplicados à segurança e ao aprendizado.
 
 ---
 
